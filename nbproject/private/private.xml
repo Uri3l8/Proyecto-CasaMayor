@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/ui/CasaMayorApp.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/controller/IncidenciasController.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/service/IncidenciaService.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/data/IncidenciaDAO.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/data/CuidadosDAO.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/util/Conectar.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/controller/ResidentesController.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/controller/CuidadosController.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/ui/table/IncidenciaTableModel.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/ui/table/CuidadoTableModel.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/ui/table/ResidenteTableModel.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/data/TurnoDAO.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/service/TurnoService.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/controller/TurnosController.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/ui/table/TurnoTableModel.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/controller/ReportesController.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/ui/table/ReporteTableModel.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/data/ReporteDAO.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/service/ReporteService.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/controller/ActividadesController.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/data/ActividadDAO.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/ui/table/ActividadTableModel.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/service/ActividadService.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/controller/ConfiguracionController.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/data/ConfiguracionCentroDAO.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/service/ConfiguracionService.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/model/ConfiguracionCentro.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/AppLauncher.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/service/CuidadosService.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/model/Turno.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/data/BaseDAO.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/data/ResidenteDAO.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/model/Actividad.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/model/CategoriaActividad.java</file>
+            <file>file:/C:/Users/Capito/Documents/NetBeansProjects/CasaMayor/src/com/casamayor/service/ResidenteService.java</file>
+        </group>
+    </open-files>
+</project-private>
